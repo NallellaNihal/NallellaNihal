@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Nallella%20Nihal&fontSize=48&fontColor=00FFAB&animation=fadeIn&fontAlignY=38&desc=Security%20%7C%20Formal%20Verification%20%7C%20AI%2FML&descAlignY=58&descColor=00FFAB" />
@@ -27,6 +28,8 @@
 ## 🎓 About Me
 
 > Software Engineer at **NITMiner Technologies Pvt. Ltd.**, working on **TrustInn blockchain security platform** in collaboration with **NIT Warangal**.
+>
+> 🎓 Pursuing **M.Tech at National Institute of Technology Warangal (NIT Warangal)**.
 
 * 🔐 Building **smart contract security pipelines**
 * ⚙️ Working with **CBMC, KLEE, solc-bmc (BMC + DSE)**
